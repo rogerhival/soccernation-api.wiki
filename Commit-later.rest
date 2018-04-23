@@ -13,4 +13,4 @@ public IActionResult GetTeamInFixture(Guid id, Guid competitionId)
     return Ok(fixtures);
 }
 
-WTF this formatt ^^^
+WTF this format ^^^
