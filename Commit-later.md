@@ -1,3 +1,6 @@
+Eae..
+
+
 [HttpGet]
 [Route("team/{id}/competition/{competitionId}")]
 public IActionResult GetTeamInFixture(Guid id, Guid competitionId)
@@ -10,3 +13,5 @@ public IActionResult GetTeamInFixture(Guid id, Guid competitionId)
 
     return Ok(fixtures);
 }
+
+WTF this formatt ^^^
